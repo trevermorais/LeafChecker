@@ -1,0 +1,8 @@
+Put your trained model files in this folder, next to config.json:
+  plant.onnx    the classifier
+  labels.json   class names, same order as the model outputs
+Without them the app still opens, but shows clearly-labelled DEMO results.
+
+config.json defaults match training/train_plant_classifier.py (ImageNet normalisation, logits output).
+If you export a YOLO (Ultralytics) classification model instead, use:
+  { "size": 224, "mean": [0,0,0], "std": [1,1,1], "softmax": false, "minConfidence": 0.6 }

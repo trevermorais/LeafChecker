@@ -1,0 +1,205 @@
+{
+  "disclaimer": "This is an automated estimate from a photo, not a professional diagnosis. For valuable crops or a serious outbreak, check with a local agricultural extension service or plant clinic.",
+  "uncertain": {
+    "summary": "We couldn't identify this leaf with enough confidence to give a reliable answer. A clearer photo usually fixes this.",
+    "actions": [
+      "Take the photo in soft daylight, without flash or harsh shadows.",
+      "Fill the frame with one leaf and keep it in focus.",
+      "Choose a leaf that shows the problem, and photograph the top and underside separately.",
+      "If the plant still looks unwell, ask a local garden centre or agricultural extension service."
+    ]
+  },
+  "types": {
+    "healthy": {
+      "severity": "none",
+      "summary": "No visible signs of disease on this leaf.",
+      "actions": [
+        "Keep your usual watering and feeding routine.",
+        "Look at the plant again in about a week, including the undersides of the leaves."
+      ],
+      "prevention": [
+        "Water at the base of the plant rather than over the leaves.",
+        "Leave enough space between plants for air to move.",
+        "Pick off dead or yellowing leaves as they appear."
+      ]
+    },
+    "fungal_leaf_spot": {
+      "severity": "moderate",
+      "summary": "This looks like a fungal leaf disease. It is usually manageable if you act early.",
+      "actions": [
+        "Pick off the worst affected leaves and put them in the bin, not the compost.",
+        "Water at the base, in the morning, and keep the leaves dry.",
+        "Thin out crowded growth so air can circulate.",
+        "If it keeps spreading, ask your garden centre or local agricultural extension service about a fungicide labelled for this crop."
+      ],
+      "prevention": [
+        "Clear fallen leaves and plant debris at the end of the season.",
+        "Rotate where you grow this crop from year to year.",
+        "Mulch the soil to stop spores splashing up onto the leaves."
+      ]
+    },
+    "blight": {
+      "severity": "high",
+      "summary": "This looks like a blight, which can spread through a whole crop quickly in damp weather.",
+      "actions": [
+        "Act quickly: remove and bin the affected leaves, or the whole plant if it is badly infected. Do not compost them.",
+        "Stop watering from overhead and keep the foliage dry.",
+        "Ask your local agricultural extension service which fungicide is labelled for this crop and when to apply it.",
+        "Check neighbouring plants every day or two."
+      ],
+      "prevention": [
+        "Choose resistant varieties where they are available.",
+        "Rotate crops, and avoid planting tomatoes or potatoes in the same spot in consecutive years.",
+        "Space and stake plants so the leaves dry quickly after rain or watering."
+      ]
+    },
+    "rust": {
+      "severity": "moderate",
+      "summary": "This looks like a rust, a fungal disease that forms small coloured pustules on the leaves.",
+      "actions": [
+        "Remove and bin the leaves with the most pustules.",
+        "Water at the base and keep the leaves dry.",
+        "If the infection is early, ask your garden centre about a fungicide labelled for rust on this crop."
+      ],
+      "prevention": [
+        "Choose resistant varieties where they are available.",
+        "Clear plant debris at the end of the season, and ask a local expert whether nearby host plants need removing."
+      ]
+    },
+    "powdery_mildew": {
+      "severity": "moderate",
+      "summary": "This looks like powdery mildew, a white fungal coating that weakens the plant if it spreads.",
+      "actions": [
+        "Remove the worst affected leaves and bin them.",
+        "Thin crowded growth to improve airflow.",
+        "Treat with a product labelled for powdery mildew on this plant (for example sulfur, potassium bicarbonate or a neem-based spray) and follow the label.",
+        "Keep the plant in a sunny spot where possible."
+      ],
+      "prevention": [
+        "Plant in sun with good airflow.",
+        "Avoid heavy nitrogen feeding, which pushes out soft new growth that mildew likes."
+      ]
+    },
+    "bacterial": {
+      "severity": "moderate",
+      "summary": "This looks like a bacterial leaf disease. It spreads in splashing water and on wet hands and tools.",
+      "actions": [
+        "Remove and bin affected leaves. Don't handle the plants while the leaves are wet, as that spreads the bacteria.",
+        "Water at the base and avoid splashing soil onto the leaves.",
+        "Copper-based sprays labelled for the crop can slow the spread but will not cure existing spots.",
+        "Disinfect pruning tools between plants."
+      ],
+      "prevention": [
+        "Start with certified disease-free seed or plants.",
+        "Rotate crops for at least a couple of years.",
+        "Clear all crop debris at the end of the season."
+      ]
+    },
+    "virus": {
+      "severity": "high",
+      "summary": "This looks like a plant virus. Viruses cannot be cured, so the goal is to stop them spreading.",
+      "actions": [
+        "Remove and destroy the infected plant (bin it, don't compost it) so it doesn't spread.",
+        "Control the insects that carry viruses, such as whiteflies and aphids, and check nearby plants.",
+        "Wash your hands and disinfect tools after touching affected plants."
+      ],
+      "prevention": [
+        "Choose virus-resistant or tolerant varieties.",
+        "Use insect netting over young plants.",
+        "Buy healthy, certified plants and seed."
+      ]
+    },
+    "mites": {
+      "severity": "moderate",
+      "summary": "This looks like spider mite damage. These tiny pests suck sap from the underside of leaves.",
+      "actions": [
+        "Spray the plant, especially the undersides of the leaves, with a strong jet of water to knock the mites off.",
+        "Use insecticidal soap or neem oil following the label, repeating every few days.",
+        "Look at the underside of leaves for tiny moving dots or fine webbing.",
+        "Keep the plant well watered, since mites favour stressed plants."
+      ],
+      "prevention": [
+        "Check leaf undersides weekly in hot, dry weather.",
+        "Avoid dusty conditions and drought stress.",
+        "Encourage natural predators such as ladybirds and lacewings."
+      ]
+    },
+    "citrus_greening": {
+      "severity": "high",
+      "summary": "This looks like citrus greening (huanglongbing), a serious disease with no cure that is spread by a small insect.",
+      "actions": [
+        "Contact your local agricultural authority or extension service to confirm the diagnosis. In many regions it must be reported.",
+        "Do not move cuttings, fruit or plants from this tree to other areas.",
+        "Control the Asian citrus psyllid that spreads it, following local guidance."
+      ],
+      "prevention": [
+        "Buy only certified disease-free citrus trees.",
+        "Watch new growth for psyllids and follow any local control programme."
+      ]
+    },
+    "wood_disease": {
+      "severity": "high",
+      "summary": "Leaf symptoms like this can point to a wood disease inside the vine, which cannot be cured.",
+      "actions": [
+        "In dry weather, prune out dead or diseased wood and disinfect your tools between cuts.",
+        "Mark the vine and keep an eye on it from season to season.",
+        "Ask a local vineyard advisor about management options for your region."
+      ],
+      "prevention": [
+        "Prune in dry weather, avoid large cuts and protect pruning wounds.",
+        "Remove and destroy dead vines and pruned wood."
+      ]
+    },
+    "unknown": {
+      "severity": "moderate",
+      "summary": "The model recognised a problem that isn't in our advice library yet.",
+      "actions": [
+        "Compare the leaf with photos from a trusted plant-disease source, or ask your local agricultural extension service or garden centre.",
+        "Keep the plant apart from others if you can, and avoid wetting its leaves."
+      ],
+      "prevention": [
+        "Water at the base and keep good airflow around the plant."
+      ]
+    }
+  },
+  "conditions": [
+    { "match": ["apple", "scab"], "plant": "Apple", "name": "Apple scab", "type": "fungal_leaf_spot", "note": "Olive-green to brown scabby spots on the leaves, caused by a fungus that thrives in cool, wet spring weather." },
+    { "match": ["apple", "black rot"], "plant": "Apple", "name": "Black rot (frogeye leaf spot)", "type": "fungal_leaf_spot", "note": "Brown spots with purple edges, known as frogeye leaf spot. The same fungus can rot fruit and damage branches." },
+    { "match": ["apple", "cedar apple rust"], "plant": "Apple", "name": "Cedar apple rust", "type": "rust", "note": "Bright yellow-orange spots on the leaves. The fungus alternates between apple trees and nearby juniper or cedar." },
+    { "match": ["apple", "healthy"], "plant": "Apple", "name": "Healthy", "type": "healthy", "note": "" },
+    { "match": ["blueberry", "healthy"], "plant": "Blueberry", "name": "Healthy", "type": "healthy", "note": "" },
+    { "match": ["cherry", "powdery mildew"], "plant": "Cherry", "name": "Powdery mildew", "type": "powdery_mildew", "note": "White powdery growth on young leaves, which may curl and distort." },
+    { "match": ["cherry", "healthy"], "plant": "Cherry", "name": "Healthy", "type": "healthy", "note": "" },
+    { "match": ["corn", "gray leaf spot"], "plant": "Corn", "name": "Gray leaf spot", "type": "fungal_leaf_spot", "note": "Narrow, rectangular tan-to-grey lesions between the leaf veins, favoured by warm, humid weather and corn residue." },
+    { "match": ["corn", "common rust"], "plant": "Corn", "name": "Common rust", "type": "rust", "note": "Small, powdery, brick-red pustules on both sides of the leaf." },
+    { "match": ["corn", "northern leaf blight"], "plant": "Corn", "name": "Northern leaf blight", "type": "blight", "note": "Long, cigar-shaped grey-green to tan lesions on the leaves." },
+    { "match": ["corn", "healthy"], "plant": "Corn", "name": "Healthy", "type": "healthy", "note": "" },
+    { "match": ["grape", "black rot"], "plant": "Grape", "name": "Black rot", "type": "fungal_leaf_spot", "note": "Brown circular leaf spots with dark borders. The same fungus can shrivel the berries into hard black mummies." },
+    { "match": ["grape", "esca"], "plant": "Grape", "name": "Esca (black measles)", "type": "wood_disease", "note": "A trunk disease that causes tiger-stripe patterns on the leaves and spotted berries." },
+    { "match": ["grape", "leaf blight"], "plant": "Grape", "name": "Leaf blight (Isariopsis leaf spot)", "type": "fungal_leaf_spot", "note": "Dark brown, irregular leaf spots that can cause early leaf drop late in the season." },
+    { "match": ["grape", "healthy"], "plant": "Grape", "name": "Healthy", "type": "healthy", "note": "" },
+    { "match": ["orange"], "plant": "Orange", "name": "Citrus greening (huanglongbing)", "type": "citrus_greening", "note": "Blotchy yellow leaves and small, lopsided, bitter fruit, spread by a tiny insect called the Asian citrus psyllid." },
+    { "match": ["peach", "bacterial spot"], "plant": "Peach", "name": "Bacterial spot", "type": "bacterial", "note": "Small angular dark spots that fall out and leave a shot-hole look. Fruit can be marked too." },
+    { "match": ["peach", "healthy"], "plant": "Peach", "name": "Healthy", "type": "healthy", "note": "" },
+    { "match": ["pepper", "bacterial spot"], "plant": "Pepper", "name": "Bacterial spot", "type": "bacterial", "note": "Small, water-soaked spots that turn dark and slightly raised. Leaves may yellow and drop." },
+    { "match": ["pepper", "healthy"], "plant": "Pepper", "name": "Healthy", "type": "healthy", "note": "" },
+    { "match": ["potato", "early blight"], "plant": "Potato", "name": "Early blight", "type": "blight", "note": "Dark brown spots with concentric rings, like a target, appearing on the older leaves first." },
+    { "match": ["potato", "late blight"], "plant": "Potato", "name": "Late blight", "type": "blight", "note": "Fast-spreading, water-soaked dark patches, often with white fuzzy growth underneath in damp weather. It spreads very quickly." },
+    { "match": ["potato", "healthy"], "plant": "Potato", "name": "Healthy", "type": "healthy", "note": "" },
+    { "match": ["raspberry", "healthy"], "plant": "Raspberry", "name": "Healthy", "type": "healthy", "note": "" },
+    { "match": ["soybean", "healthy"], "plant": "Soybean", "name": "Healthy", "type": "healthy", "note": "" },
+    { "match": ["squash", "powdery mildew"], "plant": "Squash", "name": "Powdery mildew", "type": "powdery_mildew", "note": "White powdery patches on the leaf surfaces that can spread to cover the whole leaf." },
+    { "match": ["strawberry", "leaf scorch"], "plant": "Strawberry", "name": "Leaf scorch", "type": "fungal_leaf_spot", "note": "Many small purple spots that grow together until the leaf looks scorched." },
+    { "match": ["strawberry", "healthy"], "plant": "Strawberry", "name": "Healthy", "type": "healthy", "note": "" },
+    { "match": ["tomato", "bacterial spot"], "plant": "Tomato", "name": "Bacterial spot", "type": "bacterial", "note": "Small, dark, greasy-looking spots that can have a yellow halo." },
+    { "match": ["tomato", "early blight"], "plant": "Tomato", "name": "Early blight", "type": "blight", "note": "Brown spots with target-like rings on the older, lower leaves, often with yellowing around them." },
+    { "match": ["tomato", "late blight"], "plant": "Tomato", "name": "Late blight", "type": "blight", "note": "Large, greasy grey-green patches that turn brown, sometimes with white fuzz underneath. It spreads very quickly in cool, wet weather." },
+    { "match": ["tomato", "leaf mold"], "plant": "Tomato", "name": "Leaf mould", "type": "fungal_leaf_spot", "note": "Pale yellow patches on the upper leaf surface with olive-grey mould underneath, common in humid, poorly ventilated spaces." },
+    { "match": ["tomato", "septoria"], "plant": "Tomato", "name": "Septoria leaf spot", "type": "fungal_leaf_spot", "note": "Many small round spots with dark borders and pale centres, usually on the lower leaves." },
+    { "match": ["tomato", "spider mite"], "plant": "Tomato", "name": "Spider mites", "type": "mites", "note": "Fine stippling and bronzing on the leaves, sometimes with fine webbing underneath." },
+    { "match": ["tomato", "target spot"], "plant": "Tomato", "name": "Target spot", "type": "fungal_leaf_spot", "note": "Brown spots with concentric rings and yellow halos on the leaves." },
+    { "match": ["tomato", "yellow leaf curl"], "plant": "Tomato", "name": "Yellow leaf curl virus", "type": "virus", "note": "Upward-curling, yellowing, stunted leaves. It is spread by whiteflies." },
+    { "match": ["tomato", "mosaic"], "plant": "Tomato", "name": "Mosaic virus", "type": "virus", "note": "Light and dark green mottling and distorted leaves. It spreads easily on hands, tools and seed." },
+    { "match": ["tomato", "healthy"], "plant": "Tomato", "name": "Healthy", "type": "healthy", "note": "" }
+  ]
+}

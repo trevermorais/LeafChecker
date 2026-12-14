@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">LeafCheck</string>
+    <string name="title_activity_main">LeafCheck</string>
+    <string name="package_name">com.example.leafcheck</string>
+    <string name="custom_url_scheme">com.example.leafcheck</string>
+</resources>

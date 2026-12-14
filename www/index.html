@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#15803d">
+<title>LeafCheck</title>
+<meta name="description" content="Snap a photo of a leaf and get a plant health report in seconds.">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="LeafCheck">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="/styles.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 20 4c0 10-5 15-14 15z"/><path d="M5 19c3-5 6-8 10-10"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 9"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17.2v.1"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17v.1"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></symbol>
+  <symbol id="i-frame" viewBox="0 0 24 24"><path d="M4 9V5h4M20 9V5h-4M4 15v4h4M20 15v4h-4"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></symbol>
+</svg>
+
+<div class="app" id="app">
+
+  <div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
+
+  <header class="topbar" id="topbar">
+    <div class="brand">
+      <span class="logo"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg></span>
+      <span class="brand-name">LeafCheck</span>
+    </div>
+    <span class="page-label" id="page-label">Home</span>
+  </header>
+
+  <main class="pager" id="pager">
+
+    <!-- HOME -->
+    <section class="page" id="page-home" aria-label="Home">
+      <div class="scroll" id="scroll-home">
+
+        <section class="hero reveal in" id="hero">
+          <div class="hero-leaves" aria-hidden="true">
+            <svg class="fl l1"><use href="#i-leaf"/></svg>
+            <svg class="fl l2"><use href="#i-leaf"/></svg>
+            <svg class="fl l3"><use href="#i-leaf"/></svg>
+          </div>
+          <p class="eyebrow" id="greeting">Plant health check</p>
+          <h1>Is your plant<br>feeling okay?</h1>
+          <p class="lede">Snap a photo of a leaf and get a clear health report in seconds.</p>
+          <div class="hero-actions">
+            <button class="btn btn-light" id="hero-scan" type="button"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg>Scan a leaf</button>
+            <button class="btn btn-ghost-light" id="hero-upload" type="button"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg>Upload photo</button>
+          </div>
+        </section>
+
+        <p class="swipe-hint reveal" style="--d:150ms"><span>Swipe left for your history</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></p>
+
+        <div class="grid2">
+          <div class="reveal" style="--d:80ms"><div class="island stat float"><span class="stat-num" id="stat-total">0</span><span class="stat-label">Leaves checked</span></div></div>
+          <div class="reveal" style="--d:160ms"><div class="island stat float alt"><span class="stat-num" id="stat-healthy">0</span><span class="stat-label">Looking healthy</span></div></div>
+        </div>
+
+        <section class="island block reveal" id="recent-wrap" aria-labelledby="recent-h">
+          <div class="row-head"><h2 id="recent-h">Recent scans</h2><button class="link" id="see-all" type="button">See all</button></div>
+          <div id="recent-list" class="recent"></div>
+          <p class="muted small" id="recent-empty">Nothing here yet. Your first scan will show up here.</p>
+        </section>
+
+        <section class="reveal" aria-labelledby="how-h">
+          <h2 class="section-title" id="how-h">How it works</h2>
+          <div class="steps-stack">
+            <div class="island step reveal" style="--d:0ms"><span class="step-ic">1</span><div><h3>Snap</h3><p>Tap the camera button and photograph a single leaf.</p></div></div>
+            <div class="island step reveal" style="--d:90ms"><span class="step-ic">2</span><div><h3>Analyse</h3><p>We look for spots, mould, mites and other signs of trouble.</p></div></div>
+            <div class="island step reveal" style="--d:180ms"><span class="step-ic">3</span><div><h3>Act</h3><p>Get simple steps to treat the problem and stop it coming back.</p></div></div>
+          </div>
+        </section>
+
+        <section class="island block tips reveal" aria-labelledby="tips-h">
+          <h2 id="tips-h">Get a better reading</h2>
+          <ul class="tip-list">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span>Use soft daylight. Avoid harsh shadows and flash.</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-frame"/></svg><span>Fill the frame with one leaf, in focus.</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg><span>Pick a leaf that shows the problem, not just the healthiest one.</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-drop"/></svg><span>Wipe off water droplets and dust first.</span></li>
+          </ul>
+        </section>
+
+        <p class="fine reveal">LeafCheck gives an automated estimate from a photo. It is not a professional diagnosis.</p>
+      </div>
+    </section>
+
+    <!-- HISTORY -->
+    <section class="page" id="page-history" aria-label="History">
+      <div class="scroll" id="scroll-history">
+        <div class="page-head reveal">
+          <h1>History</h1>
+          <p class="lede dark">Every leaf you have checked, saved on this phone.</p>
+        </div>
+
+        <div class="chips reveal" role="group" aria-label="Filter history" style="--d:80ms">
+          <button class="chip active" data-filter="all" type="button" aria-pressed="true">All</button>
+          <button class="chip" data-filter="healthy" type="button" aria-pressed="false">Healthy</button>
+          <button class="chip" data-filter="issues" type="button" aria-pressed="false">Needs attention</button>
+        </div>
+
+        <div class="list" id="history-list"></div>
+
+        <div class="island empty reveal" id="history-empty" hidden>
+          <div class="empty-art" aria-hidden="true"><svg class="ic"><use href="#i-leaf"/></svg></div>
+          <h2>No scans yet</h2>
+          <p>Tap the camera button to check your first leaf.</p>
+          <button class="btn btn-primary" id="empty-scan" type="button"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg>Scan a leaf</button>
+        </div>
+
+        <button class="btn btn-danger-soft clear" id="clear-history" type="button" hidden><svg class="ic" aria-hidden="true"><use href="#i-trash"/></svg><span>Clear history</span></button>
+      </div>
+    </section>
+
+  </main>
+
+  <nav class="dock" aria-label="Main">
+    <button class="dock-btn active" data-go="0" type="button" aria-label="Home" aria-current="page"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg><span>Home</span></button>
+    <div class="dock-center"><button class="fab" id="fab" type="button" aria-label="Open camera to scan a leaf"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg></button></div>
+    <button class="dock-btn" data-go="1" type="button" aria-label="History"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span>History</span></button>
+  </nav>
+
+  <div class="backdrop" id="backdrop"></div>
+  <aside class="sheet" id="sheet" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="sheet-title" aria-hidden="true">
+    <div class="grab" id="grab"><span></span></div>
+    <button class="sheet-close" id="sheet-close" type="button" aria-label="Close"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="sheet-body" id="sheet-body"></div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<input type="file" id="file-camera" accept="image/*" capture="environment" hidden>
+<input type="file" id="file-gallery" accept="image/*" hidden>
+
+<script src="/engine.js" defer></script>
+<script src="/app.js" defer></script>
+</body>
+</html>
